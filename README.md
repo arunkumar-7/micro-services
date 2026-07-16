@@ -11,13 +11,15 @@ A Java Spring Boot Microservices project demonstrating service discovery and API
 - Netflix Eureka
 - Maven
 
-## 📂 Project Structure
+## 📁 Project Structure
 
+```text
 micro-services/
-├── api-gateway
-├── auth-service
-├── eureka-service
-└── user-service
+├── api-gateway/
+├── auth-service/
+├── eureka-service/
+└── user-service/
+```
 
 ## 🛠 Services
 
